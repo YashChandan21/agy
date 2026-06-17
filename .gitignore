@@ -1,0 +1,22 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# System / IDE files
+.DS_Store
+.idea/
+.vscode/
+
+# Project logs/scratches
+*.log
+scratch/
